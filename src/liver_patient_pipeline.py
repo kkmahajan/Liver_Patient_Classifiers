@@ -99,7 +99,7 @@ def build_models() -> dict[str, Pipeline]:
         ),
         "Random Forest": RandomForestClassifier(
             n_estimators=300, class_weight="balanced_subsample",
-            random_state=RANDOM_STATE, n_jobs=-1
+            random_state=RANDOM_STATE, n_jobs=1
         ),
     }
     return {
